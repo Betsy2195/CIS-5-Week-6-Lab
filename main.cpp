@@ -8,20 +8,22 @@ using std::endl;
 
 int main() {
     //for loop will add even numbers from 0-100.
+    int even = 0;
     for (int i=0; i<=100; i=i+2) {
-    cout << i << " ";
+    even += i;
     }
-    cout << endl;
+    cout << even << endl;
 
     //while loop will add odd numbers from 1-99.
+    int odd = 0;
     int x=1;
     while (x<=99) {
-    cout << x << " ";
+    odd += x;
 
     // Adds 2 to only count odd numbers.
     x=x+2;
     } 
-    cout << endl;
+    cout << odd << endl;
 
   return 0;
 }
